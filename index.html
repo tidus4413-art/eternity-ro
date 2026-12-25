@@ -34,6 +34,28 @@
     text-align:center;
     border-bottom:1px solid var(--line);
   }
+  .hero{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:44px;
+    max-width:1040px;
+    margin:0 auto;
+    text-align:left;
+  }
+  .hero-art{
+    flex:0 0 300px;
+    width:300px;
+    height:auto;
+    border-radius:14px;
+    border:1px solid var(--line);
+    box-shadow:0 24px 60px rgba(0,0,0,.55);
+  }
+  .hero-text{min-width:0}
+  @media (max-width:760px){
+    .hero{flex-direction:column;gap:26px;text-align:center}
+    .hero-art{flex:0 0 auto;width:min(260px,70vw)}
+  }
   .kicker{
     letter-spacing:.32em;
     text-transform:uppercase;
@@ -142,9 +164,14 @@
 <body>
 
 <header>
-  <div class="kicker">Serveur privé · Pre-Renewal</div>
-  <h1>ETERNITY-RO</h1>
-  <p class="tagline">Ragnarok Online privé, taux <b>5000x</b>, 4ᵉ classes, ASPD 195, stats jusqu'à 500. Rejoins l'aventure.</p>
+  <div class="hero">
+    <img class="hero-art" src="hero.jpg" alt="Eternity-Ro" width="580" height="737">
+    <div class="hero-text">
+      <div class="kicker">Serveur privé · Pre-Renewal</div>
+      <h1>ETERNITY-RO</h1>
+      <p class="tagline">Ragnarok Online privé, taux <b>5000x</b>, 4ᵉ classes, ASPD 195, stats jusqu'à 500. Rejoins l'aventure.</p>
+    </div>
+  </div>
   <div class="badges">
     <span class="badge">Taux <b>5000x</b></span>
     <span class="badge">Niveau max <b>500</b></span>
