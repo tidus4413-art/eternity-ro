@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eternity-Ro — Serveur Ragnarok Online 5000x</title>
+<style>
+  :root{
+    --bg:#0a0d14;
+    --bg2:#111622;
+    --panel:#151b2b;
+    --line:#232c42;
+    --txt:#e6ebf5;
+    --dim:#8b96ad;
+    --gold:#e8c26a;
+    --gold2:#b8933f;
+    --blue:#5b8def;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 50% -10%, #1a2340 0%, transparent 60%),
+      var(--bg);
+    color:var(--txt);
+    font:16px/1.65 "Segoe UI",system-ui,-apple-system,sans-serif;
+  }
+  a{color:var(--gold);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  header{
+    padding:72px 24px 56px;
+    text-align:center;
+    border-bottom:1px solid var(--line);
+  }
+  .kicker{
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    font-size:12px;
+    color:var(--gold);
+    margin-bottom:18px;
+  }
+  h1{
+    margin:0 0 14px;
+    font-size:clamp(38px,7vw,72px);
+    letter-spacing:.06em;
+    font-weight:800;
+    background:linear-gradient(180deg,#fff 0%,var(--gold) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .tagline{color:var(--dim);font-size:clamp(15px,2vw,19px);margin:0 auto;max-width:640px}
+  .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .badge{
+    border:1px solid var(--line);
+    background:var(--bg2);
+    border-radius:999px;
+    padding:6px 16px;
+    font-size:13px;
+    color:var(--dim);
+  }
+  .badge b{color:var(--gold)}
+
+  main{max-width:960px;margin:0 auto;padding:56px 24px 96px}
+  section{margin-bottom:64px}
+  h2{
+    font-size:22px;
+    letter-spacing:.04em;
+    margin:0 0 22px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--line);
+  }
+  h2 span{color:var(--gold);margin-right:10px}
+
+  .steps{display:grid;gap:14px}
+  .step{
+    display:flex;
+    gap:18px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:20px 22px;
+  }
+  .num{
+    flex:0 0 34px;
+    height:34px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    background:linear-gradient(180deg,var(--gold),var(--gold2));
+    color:#141414;
+    font-weight:800;
+    font-size:15px;
+  }
+  .step h3{margin:0 0 6px;font-size:17px}
+  .step p{margin:0;color:var(--dim);font-size:15px}
+  .step code{
+    background:#0c1120;
+    border:1px solid var(--line);
+    border-radius:5px;
+    padding:2px 7px;
+    font-size:13.5px;
+    color:var(--gold);
+  }
+
+  .btn{
+    display:inline-block;
+    background:linear-gradient(180deg,var(--gold),var(--gold2));
+    color:#141414;
+    font-weight:800;
+    padding:14px 30px;
+    border-radius:10px;
+    letter-spacing:.02em;
+    transition:transform .12s ease,filter .12s ease;
+  }
+  .btn:hover{text-decoration:none;transform:translateY(-1px);filter:brightness(1.08)}
+  .btn.ghost{
+    background:transparent;
+    color:var(--gold);
+    border:1px solid var(--gold2);
+    padding:13px 28px;
+  }
+  .btnrow{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:8px}
+  .note{color:var(--dim);font-size:13.5px;margin-top:12px}
+
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}
+  th{color:var(--gold);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+  td:first-child{color:var(--dim);width:38%}
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:28px 24px 40px;
+    text-align:center;
+    color:var(--dim);
+    font-size:13px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kicker">Serveur privé · Pre-Renewal</div>
+  <h1>ETERNITY-RO</h1>
+  <p class="tagline">Ragnarok Online privé, taux <b>5000x</b>, 4ᵉ classes, ASPD 195, stats jusqu'à 500. Rejoins l'aventure.</p>
+  <div class="badges">
+    <span class="badge">Taux <b>5000x</b></span>
+    <span class="badge">Niveau max <b>500</b></span>
+    <span class="badge">4ᵉ classes <b>incluses</b></span>
+    <span class="badge">Client <b>2026</b></span>
+  </div>
+</header>
+
+<main>
+
+  <section id="telecharger">
+    <h2><span>01</span>Télécharger</h2>
+    <div class="btnrow">
+      <a class="btn" href="https://github.com/tidus4413-art/eternity-ro/releases/latest">Télécharger le client</a>
+      <a class="btn ghost" href="#installer">Comment installer</a>
+    </div>
+    <p class="note">Archive complète du client (environ 4,9 Go). Décompresse-la où tu veux, puis lance <code>Ragexe.exe</code>.</p>
+  </section>
+
+  <section id="installer">
+    <h2><span>02</span>Installer</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <div>
+          <h3>Télécharge l'archive</h3>
+          <p>Clique sur le bouton ci-dessus et récupère le fichier <code>.zip</code>.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div>
+          <h3>Décompresse-la</h3>
+          <p>Dans un dossier de ton choix, par exemple <code>D:\Games\Eternity</code>. Évite le Bureau et les chemins avec des accents.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div>
+          <h3>Lance le jeu</h3>
+          <p>Double-clique sur <code>Ragexe.exe</code>. Si Windows demande une autorisation, accepte.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div>
+          <h3>Connecte-toi</h3>
+          <p>Crée ton compte sur le serveur, puis entre ton identifiant et ton mot de passe dans le jeu.</p>
+        </div>
+      </div>
+    </div>
+    <p class="note">Si le jeu ne se lance pas : clic droit sur <code>Ragexe.exe</code> → <b>Exécuter en tant qu'administrateur</b>.</p>
+  </section>
+
+  <section id="serveur">
+    <h2><span>03</span>Le serveur</h2>
+    <table>
+      <tr><th>Réglage</th><th>Valeur</th></tr>
+      <tr><td>Nom</td><td>Eternity-Ro</td></tr>
+      <tr><td>Type</td><td>Pre-Renewal</td></tr>
+      <tr><td>Taux d'expérience</td><td>5000x</td></tr>
+      <tr><td>Niveau maximum</td><td>500</td></tr>
+      <tr><td>Statistiques maximum</td><td>500</td></tr>
+      <tr><td>ASPD maximum</td><td>195</td></tr>
+      <tr><td>Classes</td><td>Toutes, 4ᵉ classes incluses</td></tr>
+      <tr><td>Client</td><td>2026</td></tr>
+    </table>
+  </section>
+
+  <section id="aide">
+    <h2><span>04</span>Aide</h2>
+    <p style="color:var(--dim)">Un souci pour te connecter, un bug, une question ? Écris-moi sur Discord ou par message.</p>
+  </section>
+
+</main>
+
+<footer>
+  Eternity-Ro — serveur privé non officiel. Ragnarok Online est une marque de Gravity Co., Ltd.
+</footer>
+
+</body>
+</html>
