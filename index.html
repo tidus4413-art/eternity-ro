@@ -6,22 +6,23 @@
 <title>Eternity-Ro — Serveur Ragnarok Online 5000x</title>
 <style>
   :root{
-    --bg:#0a0d14;
-    --bg2:#111622;
-    --panel:#151b2b;
-    --line:#232c42;
-    --txt:#e6ebf5;
-    --dim:#8b96ad;
-    --gold:#e8c26a;
-    --gold2:#b8933f;
-    --blue:#5b8def;
+    --bg:#f4f1ea;
+    --bg2:#ffffff;
+    --panel:#ffffff;
+    --line:#ddd6c6;
+    --txt:#22252b;
+    --dim:#6b7280;
+    --gold:#b8860b;
+    --gold2:#8a6508;
+    --blue:#2f5fd0;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
     margin:0;
     background:
-      radial-gradient(1200px 600px at 50% -10%, #1a2340 0%, transparent 60%),
+      linear-gradient(rgba(244,241,234,.90), rgba(244,241,234,.94)),
+      url("bg.jpg") center top / cover no-repeat fixed,
       var(--bg);
     color:var(--txt);
     font:16px/1.65 "Segoe UI",system-ui,-apple-system,sans-serif;
@@ -33,6 +34,7 @@
     padding:72px 24px 56px;
     text-align:center;
     border-bottom:1px solid var(--line);
+    background:linear-gradient(rgba(244,241,234,.55), rgba(244,241,234,.86));
   }
   .hero{
     display:flex;
@@ -49,7 +51,7 @@
     height:auto;
     border-radius:14px;
     border:1px solid var(--line);
-    box-shadow:0 24px 60px rgba(0,0,0,.55);
+    box-shadow:0 18px 46px rgba(40,35,20,.28);
   }
   .hero-text{min-width:0}
   @media (max-width:760px){
@@ -68,7 +70,7 @@
     font-size:clamp(38px,7vw,72px);
     letter-spacing:.06em;
     font-weight:800;
-    background:linear-gradient(180deg,#fff 0%,var(--gold) 100%);
+    background:linear-gradient(180deg,#2b2f38 0%,var(--gold) 100%);
     -webkit-background-clip:text;
     background-clip:text;
     color:transparent;
@@ -112,14 +114,14 @@
     display:grid;
     place-items:center;
     background:linear-gradient(180deg,var(--gold),var(--gold2));
-    color:#141414;
+    color:#fff;
     font-weight:800;
     font-size:15px;
   }
   .step h3{margin:0 0 6px;font-size:17px}
   .step p{margin:0;color:var(--dim);font-size:15px}
   .step code{
-    background:#0c1120;
+    background:#f0ece1;
     border:1px solid var(--line);
     border-radius:5px;
     padding:2px 7px;
@@ -130,7 +132,7 @@
   .btn{
     display:inline-block;
     background:linear-gradient(180deg,var(--gold),var(--gold2));
-    color:#141414;
+    color:#fff;
     font-weight:800;
     padding:14px 30px;
     border-radius:10px;
