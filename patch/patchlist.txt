@@ -1,0 +1,3 @@
+# Eternity - patchlist
+# 1 fichier(s)
+670 edfd5fe3695658c2563abf9ab000403b data/clientinfo.xml
