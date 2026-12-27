@@ -5,7 +5,7 @@
 	<servertype>primary</servertype>
 	<connection>
 		<display>Eternity-Ro</display>
-      		<address>eternity-ro.duckdns.org</address>
+      		<address>82.41.137.65</address>
       		<port>6900</port>
       		<version>55</version>
       		<langtype>1</langtype>
