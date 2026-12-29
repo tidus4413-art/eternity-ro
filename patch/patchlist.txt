@@ -2,7 +2,7 @@
 # 879 fichier(s)
 673 809f6c618d4bfd5a18a7d6e08c2b63e7 data/clientinfo.xml
 173733 12f57d2489217cb6e0df995da112cace data/luafiles514/lua files/datainfo/accessoryid.lub
-205975 1f38728be66df2ab07fd368d8d4d653f data/luafiles514/lua files/datainfo/accname.lub
+249298 3a520b582b0a9e1f30483dbcea2fc966 data/luafiles514/lua files/datainfo/accname.lub
 116 455ec69b4dbba65200fdfd974315677c data/sprite/악세사리/Angels_Feather.act
 1221 04083fdfdaf5d484760adcbb70f5e79e data/sprite/악세사리/Angels_Feather.spr
 116 6f02c62d0cf597939029bb59ea34bbac data/sprite/악세사리/Extended_Wedding_Veil.act
