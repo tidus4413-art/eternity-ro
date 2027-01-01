@@ -3,7 +3,7 @@
 673 809f6c618d4bfd5a18a7d6e08c2b63e7 data/clientinfo.xml
 191650 9dff9a38cbbf585a08c5e882287f86e2 data/luafiles514/lua files/datainfo/accessoryid.lub
 275185 173a1d1e5388d833b14abe73cadb0224 data/luafiles514/lua files/datainfo/accname.lub
-10037 5972781aae187cd994330ca760fe073e data/luafiles514/lua files/datainfo/pcjobname.lub
+5688 91c92f05eb63fcfafefc1624d63f4eaf data/luafiles514/lua files/datainfo/pcjobname.lub
 79999 ca27337c7031d905f793fb61264261d9 data/luafiles514/lua files/stylingshop/stylingshopinfo.lub
 44628 4f6ac041762e1f3920c7ed20cb5170b9 data/sprite/¾ÆÀÌÅÛ/2_Tone_Hat.act
 3480 add846ee7b6f6aecd1b46743e33cda53 data/sprite/¾ÆÀÌÅÛ/2_Tone_Hat.spr
