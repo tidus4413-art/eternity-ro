@@ -4001,5 +4001,5 @@
 932 265beff74d168edf7cdb92bd96370a35 data/texture/À¯ÀúÀÎÅÍÆäÀÌ½º/item/zangetsu.bmp
 3966 1f3406932ca6de21d6f79ab8ab81581d ETERNITY_PATCHER.bat
 1711080 d401b5b78ca8dfa0fff653e998f0839c Setup.exe
-12308734 dc4a6156ccba94f2d8424f197f6f6c9d System/itemInfo_true.lub
+12323588 00ee81addc240f54cb6fc701691343f1 System/itemInfo_true.lub
 12216815 6ccc8e09677b6b20372fd2d0eb8ee1cc System/itemInfo_true.lub.bak_avant_eternitycoin
