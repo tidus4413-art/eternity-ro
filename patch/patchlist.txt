@@ -2,7 +2,7 @@
 # 5806 fichier(s)
 673 809f6c618d4bfd5a18a7d6e08c2b63e7 data/clientinfo.xml
 204767 81b54cb883d8b4e8ac67fe30b088bf74 data/luafiles514/lua files/datainfo/accessoryid.lub
-294521 0dbe08c14bf46381a3099b222c4fe794 data/luafiles514/lua files/datainfo/accname.lub
+293682 3cf3329aafa0eb77f56a5eeb38d0a450 data/luafiles514/lua files/datainfo/accname.lub
 7535 f0bc4c20d0a4ab86e61ba6df8f2eee54 data/luafiles514/lua files/datainfo/pcjobname.lub
 79999 ca27337c7031d905f793fb61264261d9 data/luafiles514/lua files/stylingshop/stylingshopinfo.lub
 44628 4f6ac041762e1f3920c7ed20cb5170b9 data/sprite/¾ÆÀÌÅÛ/2_Tone_Hat.act
